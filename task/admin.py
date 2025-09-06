@@ -5,7 +5,7 @@ from django.contrib import admin
 
 class TaskAdmin(admin.ModelAdmin):
     list_display = ["title","description"]
-    # prepopulated_fields = {"slug": ("title"),}
+    prepopulated_fields = {"slug": ("title", )}
     search_fields = ["title", "description"]
 
 
